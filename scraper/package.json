@@ -1,0 +1,20 @@
+{
+  "name": "american-olean-scraper",
+  "version": "1.0.0",
+  "description": "Scrape product images from American Olean website",
+  "main": "index.js",
+  "scripts": {
+    "excel-to-json": "node excel-to-json.js",
+    "scrape": "node scrape.js",
+    "scrape:test": "node scrape.js --test",
+    "scrape:full": "node scrape.js --full",
+    "apply-images": "node apply-images.js",
+    "json-to-excel": "node json-to-excel.js",
+    "build-html": "node build-html.js",
+    "full-pipeline": "node full-pipeline.js"
+  },
+  "dependencies": {
+    "puppeteer": "^22.0.0",
+    "xlsx": "^0.18.5"
+  }
+}
